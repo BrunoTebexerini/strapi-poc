@@ -1,0 +1,579 @@
+{
+  "data": {
+    "sections": [
+      {
+        "__component": "sections.pricing-table",
+        "sectionIdentifier": "section-pricing",
+        "title": "Conheça nossos planos",
+        "checkoutType": "abertura",
+        "toggle": [
+          {
+            "label": "Empresas de serviço",
+            "identifier": "toggle-empresas-servico",
+            "serviceType": "servico"
+          },
+          {
+            "label": "Empresas de comércio",
+            "identifier": "toggle-empresas-comercio",
+            "serviceType": "comercio"
+          }
+        ],
+        "services": {
+          "identifier": "services",
+          "checked": true,
+          "plans": [
+            {
+              "identifier": "default",
+              "title": "PADRÃO",
+              "subtitle": "Certificado digital incluso no plano.",
+              "description": "Você emite suas notas e paga seus impostos em nossa plataforma online.",
+              "price": {
+                "currency": "R$",
+                "from": {
+                  "before": "a partir de",
+                  "value": "@{PRICE.FROM.SERVICE.STANDARD}",
+                  "after": "por"
+                },
+                "to": {
+                  "value": "@{PRICE.SERVICE.STANDARD}",
+                  "after": "/mês"
+                }
+              },
+              "button": {
+                "redirect": "",
+                "label": "Contratar",
+                "modifier": "primary",
+                "categoriaPlano": "AVANCADO",
+                "ramoAtividade": "SERVICO"
+              }
+            },
+            {
+              "identifier": "multibenefits",
+              "badge": "MELHOR CUSTO-BENEFÍCIO",
+              "title": "MULTIBENEFÍCIOS",
+              "subtitle": "Benefícios para sua saúde e bem-estar.",
+              "price": {
+                "currency": "R$",
+                "from": {
+                  "before": "a partir de",
+                  "value": "@{PRICE.FROM.SERVICE.MULTIBENEFITS}",
+                  "after": "por"
+                },
+                "to": {
+                  "value": "@{PRICE.SERVICE.MULTIBENEFITS}",
+                  "after": "/mês"
+                }
+              },
+              "description": "<span class=\"description__open-modal\">Pacote de benefícios</span> exclusivos no plano.",
+              "button": {
+                "redirect": "",
+                "label": "Contratar",
+                "modifier": "primary",
+                "categoriaPlano": "MULTIBENEFICIOS",
+                "ramoAtividade": "SERVICO"
+              }
+            },
+            {
+              "identifier": "expert-multi",
+              "badge": "ATENDIMENTO DEDICADO",
+              "title": "EXPERTS ESSENCIAL",
+              "subtitle": "Assessor e analista dedicados.",
+              "price": {
+                "currency": "R$",
+                "from": {
+                  "before": "a partir de",
+                  "value": "@{PRICE.FROM.SERVICE.EXPERTS_ESSENCIAL}",
+                  "after": "por"
+                },
+                "to": {
+                  "value": "@{PRICE.SERVICE.EXPERTS_ESSENCIAL}",
+                  "after": "/mês"
+                }
+              },
+              "description": "Ideal para quem precisa de apoio nas rotinas de contabilidade.",
+              "button": {
+                "redirect": "",
+                "label": "Contratar",
+                "modifier": "primary",
+                "categoriaPlano": "EXPERT_ESSENCIAL",
+                "ramoAtividade": "SERVICO"
+              }
+            }
+          ],
+          "featurePlans": [
+            {
+              "identifier": 0,
+              "label": "Contabilidade",
+              "features": [
+                {
+                  "identifier": 0,
+                  "label": "Contabilidade completa",
+                  "iconHide": false,
+                  "tooltipTitle": "Todas as obrigações contábeis e legais com Receita Federal, Estadual e Prefeitura:",
+                  "tooltipList": [
+                    "Cálculo e emissão de guia de impostos",
+                    "Envio de IRPJ, DIPJ, DEFIS",
+                    "Relatórios contábeis (DRE, Balanço Patrimonial, Balancete etc)",
+                    "Obrigações acessórias (DCTF, SPED etc)",
+                    "Documentos assinados por contador especializado"
+                  ],
+                  "included": {
+                    "default": true,
+                    "multibenefits": true,
+                    "expert": true
+                  }
+                },
+                {
+                  "identifier": 1,
+                  "label": "Processo de abertura grátis",
+                  "iconHide": false,
+                  "tooltipTitle": "Você paga apenas as taxas do governo e realiza os protocolos físicos. Indicamos o melhor regime tributário e atividades e você recebe a documentação de abertura via Correios. A abertura sem sair de casa está disponível para as cidades de Belo Horizonte, Curitiba, Florianópolis e São Paulo.",
+                  "included": {
+                    "default": true,
+                    "multibenefits": true,
+                    "expert": true
+                  }
+                },
+                {
+                  "identifier": 2,
+                  "label": "Certificado digital gratuito",
+                  "iconHide": false,
+                  "tooltipTitle": "O certificado digital é necessário para a emissão de nota fiscal eletrônica e para acessar os serviços da Receita Federal.",
+                  "included": {
+                    "default": true,
+                    "multibenefits": true,
+                    "expert": true
+                  }
+                }
+              ]
+            },
+            {
+              "identifier": 1,
+              "label": "Benefícios",
+              "features": [
+                {
+                  "identifier": 0,
+                  "label": "Pacote de benefícios: academia, consultas com psicólogo e nutricionista",
+                  "iconHide": false,
+                  "tooltipList": [
+                    "A elegibilidade ao benefício de academia se dará mediante a contratação de um plano com a TotalPass.",
+                    "O pacote saúde inclui, mensalmente, 4 consultas online com psicólogo e 1 consulta online com nutricionista."
+                  ],
+                  "included": {
+                    "default": false,
+                    "multibenefits": true,
+                    "expert": "Apenas R$ 30/mês adicionais"
+                  }
+                }
+              ]
+            },
+            {
+              "identifier": 2,
+              "label": "Atendimento",
+              "features": [
+                {
+                  "identifier": 0,
+                  "label": "Atendimento via chat <br /> e e-mail das 9h às 17h30",
+                  "iconHide": true,
+                  "included": {
+                    "default": true,
+                    "multibenefits": true,
+                    "expert": true
+                  }
+                },
+                {
+                  "identifier": 1,
+                  "label": "Atendimento via WhatsApp das 9h às 22h",
+                  "iconHide": true,
+                  "included": {
+                    "default": true,
+                    "multibenefits": true,
+                    "expert": true
+                  }
+                },
+                {
+                  "identifier": 2,
+                  "label": "Atendimento via telefone das 9h às 18h",
+                  "iconHide": true,
+                  "included": {
+                    "default": false,
+                    "multibenefits": false,
+                    "expert": true
+                  }
+                },
+                {
+                  "identifier": 3,
+                  "label": "Atendimento via assessor dedicado",
+                  "iconHide": true,
+                  "included": {
+                    "default": false,
+                    "multibenefits": false,
+                    "expert": true
+                  }
+                },
+                {
+                  "identifier": 4,
+                  "label": "Reunião online com orientações para início da sua contabilidade",
+                  "iconHide": false,
+                  "tooltipTitle": "Reunião exclusiva para clientes que abrem empresa de serviço com a Contabilizei.",
+                  "included": {
+                    "default": "Em grupo com um especialista",
+                    "multibenefits": "Em grupo com um especialista",
+                    "expert": "Individual com seu assessor dedicado"
+                  }
+                }
+              ]
+            },
+            {
+              "identifier": 3,
+              "label": "Notas fiscais",
+              "features": [
+                {
+                  "identifier": 0,
+                  "label": "Emita quantas NF-e 55 você <br/> quiser pelo emissor da plataforma",
+                  "iconHide": true,
+                  "included": {
+                    "default": "Ilimitado",
+                    "multibenefits": "Ilimitado",
+                    "expert": "Ilimitado"
+                  }
+                },
+                {
+                  "identifier": 1,
+                  "label": "Emissão de notas fiscais pela equipe Contabilizei",
+                  "iconHide": true,
+                  "included": {
+                    "default": false,
+                    "multibenefits": false,
+                    "expert": "Até 35 NFs/mês*"
+                  }
+                }
+              ]
+            },
+            {
+              "identifier": 4,
+              "label": "Serviços financeiros",
+              "features": [
+                {
+                  "identifier": 0,
+                  "label": "Conta PJ gratuita",
+                  "iconHide": false,
+                  "tooltipTitle": "Sua conta PJ é integrada com todos seus processos contábeis e financeiros, sem custos adicionais e sem tarifas.",
+                  "included": {
+                    "default": true,
+                    "multibenefits": true,
+                    "expert": true
+                  }
+                },
+                {
+                  "identifier": 1,
+                  "label": "Conta PJ com débito automático de impostos e mensalidade",
+                  "iconHide": true,
+                  "included": {
+                    "default": "Opcional",
+                    "multibenefits": "Habilitado",
+                    "expert": "Opcional"
+                  }
+                },
+                {
+                  "identifier": 2,
+                  "label": "Importação e conciliação de extrato",
+                  "iconHide": true,
+                  "included": {
+                    "default": false,
+                    "multibenefits": false,
+                    "expert": "Até 2 contas bancárias*"
+                  }
+                },
+                {
+                  "identifier": 3,
+                  "label": "Pró-labore dos sócios",
+                  "iconHide": true,
+                  "included": {
+                    "default": "Até 2 sócios grátis",
+                    "multibenefits": "Até 2 sócios grátis",
+                    "expert": "Até 3 sócios grátis"
+                  }
+                },
+                {
+                  "identifier": 4,
+                  "label": "Folha de pagamento",
+                  "iconHide": true,
+                  "included": {
+                    "default": "Cobrado à parte",
+                    "multibenefits": "Cobrado à parte",
+                    "expert": "Até 3 funcionários grátis"
+                  }
+                },
+                {
+                  "identifier": 5,
+                  "label": "Faturamento mensal",
+                  "iconHide": false,
+                  "tooltipTitle": "O valor do faturamento mensal influencia no valor da mensalidade. Consulte nossos especialistas através do nosso chat para faturamentos superiores.",
+                  "included": {
+                    "default": "ideal até <br/> R$ 50.000*",
+                    "multibenefits": "ideal até <br/> R$ 50.000*",
+                    "expert": "ideal até <br/> R$ 200.000*"
+                  }
+                }
+              ]
+            }
+          ],
+      "featurePlansAdd": [
+        {
+          "identifier": 0,
+          "label": "Soluções adicionais",
+          "features": [
+            {
+              "identifier": 1,
+              "label": "Escritório virtual",
+              "tooltipTitle": "Proteja seu endereço residencial tendo um endereço fiscal em São Paulo.",
+              "description": "Proteção do endereço pessoal e agilidade na abertura do CNPJ por R$@{PRICE.SERVICE.VIRTUAL_OFFICE}/mês"
+            },
+            {
+              "identifier": 2,
+              "label": "Plano de saúde",
+              "tooltipTitle": "Nossos corretores apoiam você na escolha do melhor plano para o seu perfil e você paga apenas pelo plano que contratar.",
+              "description": "Preços acessíveis e condições exclusivas para planos a partir de 1 vida"
+            }
+          ]
+        }
+      ],
+          "multibenefits": {
+            "modal": {
+              "benefits": [
+                {
+                  "title": "Pacote saúde",
+                  "description": "Cuide da sua saúde e do seu bem-estar com consultas em psicólogos e nutricionistas.",
+                  "text": "Nosso parceiro",
+                  "image": {
+                    "width": "81",
+                    "height": "20",
+                    "alt": "Starbem",
+                    "src": "modal/modal-package/starbem.webp"
+                  }
+                },
+                {
+                  "title": "Academias e estúdios",
+                  "description": "Treine em mais de 15.000 academias do Brasil e tenha acesso a mais de 250 modalidades de esportes.",
+                  "text": "Nosso parceiro",
+                  "image": {
+                    "width": "55",
+                    "height": "16",
+                    "alt": "TotalPass",
+                    "src": "modal/modal-package/totalpass.webp"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "comercial": {
+          "identifier": "comercial",
+          "checked": false,
+          "plans": [
+            {
+              "identifier": "basic",
+              "title": "Para quem procura um plano mais econômico",
+              "price": {
+                "currency": "R$",
+                "from": {
+                  "before": "a partir de",
+                  "value": "@{PRICE.FROM.COMMERCE.BASIC}",
+                  "after": "por"
+                },
+                "to": {
+                  "value": "@{PRICE.COMMERCE.BASIC}",
+                  "after": "/mês"
+                }
+              },
+              "description": "Para quem está começando e busca uma solução eficiente.",
+              "button": {
+                "redirect": "",
+                "label": "Contratar",
+                "modifier": "primary",
+                "categoriaPlano": "BASICO",
+                "ramoAtividade": "COMERCIO"
+              }
+            },
+            {
+              "identifier": "default",
+              "title": "Certificado digital e folha de pagamento inclusos",
+          "badge": "PLANO INDICADO",
+          "price": {
+            "currency": "R$",
+            "from": {
+              "before": "a partir de",
+              "value": "@{PRICE.FROM.COMMERCE.STANDARD}",
+              "after": "por"
+            },
+            "to": {
+              "value": "@{PRICE.COMMERCE.STANDARD}",
+              "after": "/mês"
+            }
+          },
+          "description": "Ideal para quem prioriza segurança e praticidade em sua gestão financeira.",
+          "button": {
+            "redirect": "",
+            "label": "Contratar",
+            "modifier": "primary",
+            "categoriaPlano": "AVANCADO",
+            "ramoAtividade": "COMERCIO"
+          }
+        }
+      ],
+      "featurePlans": [
+        {
+          "identifier": 0,
+          "label": "Contabilidade",
+          "features": [
+            {
+              "identifier": 0,
+              "label": "Contabilidade completa",
+              "iconHide": false,
+              "tooltipTitle": "Todas as obrigações contábeis e legais com Receita Federal, Estadual e Prefeitura:",
+              "tooltipList": [
+                "Cálculo e emissão de guia de impostos",
+                "Envio de IRPJ, DIPJ, DEFIS",
+                "Relatórios contábeis (DRE, Balanço Patrimonial, Balancete etc)",
+                "Obrigações acessórias (DCTF, SPED etc)",
+                "Documentos assinados por contador especializado"
+              ],
+              "included": {
+                "basic": true,
+                "default": true
+              }
+            },
+            {
+              "identifier": 1,
+              "label": "Processo de abertura grátis",
+              "iconHide": false,
+              "tooltipTitle": "Você paga apenas as taxas do governo e realiza os protocolos físicos. Indicamos o melhor regime tributário e atividades e você recebe a documentação de abertura via Correios.",
+              "included": {
+                "basic": true,
+                "default": true
+              }
+            },
+            {
+              "identifier": 2,
+              "label": "Certificado digital",
+              "iconHide": false,
+              "tooltipTitle": "O certificado digital é necessário para a emissão de nota fiscal eletrônica e para acessar os serviços da Receita Federal.",
+              "included": {
+                "basic": "Cobrado à parte",
+                "default": true
+              }
+            }
+          ]
+        },
+        {
+          "identifier": 1,
+          "label": "Atendimento",
+          "features": [
+            {
+              "identifier": 2,
+              "label": "Atendimento via WhatsApp das 9h às 22h",
+              "iconHide": true,
+              "included": {
+                "basic": true,
+                "default": true
+              }
+            },
+            {
+              "identifier": 3,
+              "label": "Atendimento via telefone das 9h às 18h",
+              "iconHide": true,
+              "included": {
+                "basic": true,
+                "default": true
+              }
+            }
+          ]
+        },
+        {
+          "identifier": 2,
+          "label": "Notas fiscais",
+          "features": [
+            {
+              "identifier": 0,
+              "label": "Emita quantas NF-e 55 você quiser pelo emissor da plataforma",
+              "iconHide": true,
+              "included": {
+                "basic": true,
+                "default": true
+              }
+            }
+          ]
+        },
+        {
+          "identifier": 3,
+          "label": "Serviços financeiros",
+          "features": [
+            {
+              "identifier": 0,
+              "label": "Conta digital PJ 100% integrada com a sua contabilidade",
+              "iconHide": false,
+              "tooltipTitle": "Sua conta PJ é integrada com todos seus processos contábeis e financeiros, sem custos adicionais e sem tarifas.",
+              "included": {
+                "basic": true,
+                "default": true
+              }
+            },
+            {
+              "identifier": 2,
+              "label": "Pró-labore dos sócios",
+              "iconHide": true,
+              "included": {
+                "basic": "Até 2 sócios grátis",
+                "default": "Até 2 sócios grátis"
+              }
+            },
+            {
+              "identifier": 3,
+              "label": "Folha de pagamento",
+              "iconHide": true,
+              "included": {
+                "basic": false,
+                "default": "Até 3 funcionários grátis"
+              }
+            },
+            {
+              "identifier": 4,
+              "label": "Faturamento mensal",
+              "iconHide": false,
+              "tooltipTitle": "O valor do faturamento mensal influencia no valor da mensalidade. Consulte nossos especialistas através do nosso chat para faturamentos superiores.",
+              "included": {
+                "basic": "ideal até R$ 100.000*",
+                "default": "ideal até R$ 100.000*"
+              }
+            },
+            {
+              "identifier": 5,
+              "label": "Regime tributário",
+              "iconHide": false,
+              "tooltipTitle": "O regime tributário da empresa influencia no valor da mensalidade. Consulte nossos especialistas através do nosso chat para faturamentos superiores.",
+              "included": {
+                "basic": "Simples Nacional",
+                "default": "Simples Nacional"
+              }
+            }
+          ]
+        }
+      ],
+      "featurePlansAdd": [
+        {
+          "identifier": 0,
+          "label": "Solução adicional",
+          "features": [
+            {
+              "identifier": 1,
+              "label": "Plano de saúde",
+              "tooltipTitle": "Nossos corretores apoiam você na escolha do melhor plano para o seu perfil e você paga apenas pelo plano que contratar.",
+              "description": "Preços acessíveis e condicões exclusivas para planos a partir de 1 vida"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

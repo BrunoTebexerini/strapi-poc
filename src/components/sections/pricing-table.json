@@ -1,0 +1,58 @@
+{
+  "collectionName": "components_sections_pricing_tables",
+  "info": {
+    "displayName": "Pricing Table Section"
+  },
+  "attributes": {
+    "sectionID": {
+      "type": "string",
+      "required": true,
+      "default": "section-pricing"
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "default": "Conheça nossos planos"
+    },
+    "checkoutType": {
+      "type": "enumeration",
+      "enum": ["abertura", "migracao"],
+      "default": "abertura"
+    },
+    "toggle": {
+      "type": "component",
+      "repeatable": true,
+      "component": "pricing.toggle-option",
+      "required": true,
+      "max": 2
+    },
+    "services": {
+      "type": "component",
+      "component": "pricing.service-type"
+    },
+    "comercial": {
+      "type": "component", 
+      "component": "pricing.commerce-type"
+    },
+    "basicPlan": {
+      "type": "component",
+      "component": "pricing.basic-plan"
+    },
+    "footer": {
+      "type": "component",
+      "component": "pricing.plans-footer"
+    },
+    "footerMobile": {
+      "type": "component",
+      "component": "pricing.plans-footer"
+    },
+    "modal": {
+      "type": "component",
+      "component": "pricing.modal-content"
+    },
+    "mobileCards": {
+      "type": "component",
+      "component": "pricing.mobile-cards-group"
+    }
+  }
+}

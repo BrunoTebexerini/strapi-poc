@@ -1,0 +1,62 @@
+{
+  "collectionName": "components_pricing_basic_plan",
+  "info": {
+    "displayName": "Basic Plan"
+  },
+  "attributes": {
+    "identifier": {
+      "type": "string",
+      "required": true
+    },
+    "business": {
+      "type": "enumeration",
+      "enum": ["services", "comercial"],
+      "default": "services"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "component",
+      "component": "pricing.icon"
+    },
+    "buttonMobile": {
+      "type": "component",
+      "component": "pricing.button"
+    },
+    "button": {
+      "type": "component",
+      "component": "pricing.button"
+    },
+    "price": {
+      "type": "component",
+      "component": "pricing.price-basic"
+    },
+    "notIncludedListLeft": {
+      "type": "json"
+    },
+    "listLeft": {
+      "type": "component",
+      "repeatable": true,
+      "component": "pricing.list-basic"
+    },
+    "notIncludedListRight": {
+      "type": "json"
+    },
+    "listRight": {
+      "type": "component",
+      "repeatable": true,
+      "component": "pricing.list-basic"
+    },
+    "notIncludedListMobile": {
+      "type": "json"
+    },
+    "listMobile": {
+      "type": "json"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_pricing_mobile_cards",
+  "info": {
+    "displayName": "Mobile Cards"
+  },
+  "attributes": {
+    "identifier": {
+      "type": "string",
+      "required": true
+    },
+    "plans": {
+      "type": "json"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "collectionName": "components_sections_blog",
+  "info": {
+    "displayName": "Blog Section"
+  },
+  "attributes": {
+    "sectionID": {
+      "type": "string",
+      "required": true,
+      "default": "blog-content"
+    },
+    "backgroundColor": {
+      "type": "string",
+      "default": "#f7f9fc"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "sectionPage": {
+      "type": "string"
+    },
+    "widthCards": {
+      "type": "string",
+      "default": "370"
+    },
+    "digitalDot": {
+      "type": "boolean",
+      "default": true
+    },
+    "cards": {
+      "type": "component",
+      "repeatable": true,
+      "component": "carousel.card"
+    },
+    "cardsDesktop": {
+      "type": "component",
+      "repeatable": true,
+      "component": "carousel.card"
+    },
+    "buttons": {
+      "type": "component",
+      "repeatable": true,
+      "component": "ui.button"
+    },
+    "carouselBreakpoints": {
+      "type": "json"
+    }
+  }
+}

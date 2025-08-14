@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_pricing_feature_mobile",
+  "info": {
+    "displayName": "Feature Mobile"
+  },
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "icon": {
+      "type": "boolean",
+      "default": false
+    },
+    "iconType": {
+      "type": "string"
+    },
+    "tooltipTitle": {
+      "type": "text"
+    },
+    "tooltipList": {
+      "type": "json"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_pricing_price_basic",
+  "info": {
+    "displayName": "Plan Basic Price"
+  },
+  "attributes": {
+    "currency": {
+      "type": "string",
+      "default": "R$"
+    },
+    "value": {
+      "type": "string",
+      "required": true
+    },
+    "after": {
+      "type": "string",
+      "default": "/mês",
+      "required": true
+    }
+  }
+}

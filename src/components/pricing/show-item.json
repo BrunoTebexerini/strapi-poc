@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_pricing_show_item",
+  "info": {
+    "displayName": "Show Item"
+  },
+  "attributes": {
+    "service": {
+      "type": "boolean",
+      "required": true
+    },
+    "comercial": {
+      "type": "boolean",
+      "required": true
+    }
+  }
+}

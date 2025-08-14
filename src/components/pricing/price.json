@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_pricing_price",
+  "info": {
+    "displayName": "Price"
+  },
+  "attributes": {
+    "value": {
+      "type": "string",
+      "required": true
+    },
+    "before": {
+      "type": "string",
+      "default": "a partir de"
+    },
+    "after": {
+      "type": "string",
+      "default": "/mês",
+      "required": true
+    }
+  }
+}

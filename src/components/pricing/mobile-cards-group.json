@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_pricing_mobile_cards_group",
+  "info": {
+    "displayName": "Mobile Cards Group"
+  },
+  "attributes": {
+    "services": {
+      "type": "component",
+      "component": "pricing.mobile-cards"
+    },
+    "comercial": {
+      "type": "component",
+      "component": "pricing.mobile-cards"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_pricing_commerce_type",
+  "info": {
+    "displayName": "Commerce Type"
+  },
+  "attributes": {
+    "identifier": {
+      "type": "string",
+      "required": true
+    },
+    "plans": {
+      "type": "component",
+      "repeatable": true,
+      "component": "pricing.plan"
+    },
+    "featurePlans": {
+      "type": "component",
+      "repeatable": true,
+      "component": "pricing.features-group"
+    },
+    "featurePlansAdd": {
+      "type": "component",
+      "repeatable": true,
+      "component": "pricing.features-group-additional"
+    }
+  }
+}

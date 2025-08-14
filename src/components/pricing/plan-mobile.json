@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_pricing_plans_mobile",
+  "info": {
+    "displayName": "Plan Mobile"
+  },
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "subdescription": {
+      "type": "string"
+    },
+    "oldPrice": {
+      "type": "string"
+    },
+    "newPrice": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "features": {
+      "type": "component",
+      "component": "pricing.feature-mobile"
+    },
+    "addFeaturesLabel": {
+      "type": "string"
+    },
+    "addFeatures": {
+      "type": "component",
+      "component": "pricing.feature-mobile"
+    },
+    "button": {
+      "type": "component",
+      "component": "pricing.button"
+    }
+  }
+}

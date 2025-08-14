@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_ui_modal_contents",
+  "info": {
+    "displayName": "Modal Content"
+  },
+  "attributes": {
+    "specialConditions": {
+      "type": "component",
+      "component": "pricing.conditions-group"
+    },
+    "additionalInformation": {
+      "type": "component",
+      "component": "pricing.conditions"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_ui_card_badges",
+  "info": {
+    "displayName": "Card Badge"
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    }
+  }
+}

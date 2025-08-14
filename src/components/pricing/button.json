@@ -1,0 +1,50 @@
+{
+  "collectionName": "components_pricing_button",
+  "info": {
+    "displayName": "Button Pricing"
+  },
+  "attributes": {
+    "identifier": {
+      "type": "string",
+      "unique": true
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "modifier": {
+      "type": "enumeration",
+      "enum": ["primary", "secondary", "secondary-outline", "tertiary", "special", "link"],
+      "default": "primary"
+    },
+    "customClass": {
+      "type": "string"
+    },
+    "redirect": {
+      "type": "string"
+    },
+    "categoriaPlano": {
+      "type": "enumeration",
+      "enum": ["BASICO", "AVANCADO", "MULTIBENEFICIOS", "EXPERT_ESSENCIAL", "NONE"],
+      "default": "NONE",
+      "required": true
+    },
+    "ramoAtividade": {
+      "type": "enumeration",
+      "enum": ["SERVICO", "COMERCIO", "NONE"],
+      "default": "NONE",
+      "required": true
+    },
+    "modal": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "component",
+      "component": "pricing.icon"
+    },
+    "show": {
+      "type": "component",
+      "component": "pricing.show-item"
+    }
+  }
+}

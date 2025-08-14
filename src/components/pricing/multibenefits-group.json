@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_pricing_multibenefits",
+  "info": {
+    "displayName": "Multibenefits"
+  },
+  "attributes": {
+    "modal": {
+      "type": "component",
+      "component": "pricing.modal-benefits"
+    }
+  }
+}

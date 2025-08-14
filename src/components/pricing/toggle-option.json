@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_pricing_toggle_options",
+  "info": {
+    "displayName": "Toggle"
+  },
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "identifier": {
+      "type": "string",
+      "required": true
+    },
+    "serviceType": {
+      "type": "enumeration",
+      "enum": ["servico", "comercio"],
+      "required": true
+    }
+  }
+}

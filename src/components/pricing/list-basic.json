@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_pricing_list_basic",
+  "info": {
+    "displayName": "Plan Basic List"
+  },
+  "attributes": {
+    "identifier": {
+      "type": "integer",
+      "required": true,
+      "unique": true
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "tooltipTitle": {
+      "type": "string"
+    },
+    "tooltipList": {
+      "type": "json"
+    },
+    "iconHide": {
+      "type": "boolean",
+      "default": false
+    },
+    "iconPosition": {
+      "type": "enumeration",
+      "enum": ["mobile", "right", "left", "hidden"],
+      "default": "mobile"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "singleType",
+  "collectionName": "abrir_empresas",
+  "info": {
+    "singularName": "abrir-empresa",
+    "pluralName": "abrir-empresas",
+    "displayName": "abrir-empresa"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "sections": {
+      "type": "dynamiczone",
+      "components": [
+        "sections.hero",
+        "sections.pricing-table",
+        "sections.blog"
+      ]
+    }
+  }
+}

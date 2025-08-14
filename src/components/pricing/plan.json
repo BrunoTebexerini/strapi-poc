@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_pricing_plans",
+  "info": {
+    "displayName": "Plan"
+  },
+  "attributes": {
+    "identifier": {
+      "type": "string",
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string",
+      "required": true
+    },
+    "badge": {
+      "type": "string"
+    },
+    "price": {
+      "type": "component",
+      "component": "pricing.price-config",
+      "required": true
+    },
+    "button": {
+      "type": "component",
+      "component": "pricing.button"
+    }
+  }
+}

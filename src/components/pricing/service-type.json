@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_pricing_service_type",
+  "info": {
+    "displayName": "Service Type"
+  },
+  "attributes": {
+    "identifier": {
+      "type": "string",
+      "required": true
+    },
+    "checked": {
+      "type": "boolean",
+      "default": false
+    },
+    "plans": {
+      "type": "component",
+      "repeatable": true,
+      "component": "pricing.plan"
+    },
+    "featurePlans": {
+      "type": "component",
+      "repeatable": true,
+      "component": "pricing.features-group"
+    },
+    "featurePlansAdd": {
+      "type": "component",
+      "repeatable": true,
+      "component": "pricing.features-group-additional"
+    },
+    "multibenefits": {
+      "type": "component",
+      "component": "pricing.multibenefits-group"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_pricing_feature_additional",
+  "info": {
+    "displayName": "Feature Additional"
+  },
+  "attributes": {
+    "identifier": {
+      "type": "integer",
+      "required": true,
+      "unique": true
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "tooltipTitle": {
+      "type": "string"
+    },
+    "tooltipList": {
+      "type": "json"
+    },
+    "description": {
+        "type": "string",
+        "required": true
+    }
+  }
+}

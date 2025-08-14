@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_pricing_icon",
+  "info": {
+    "displayName": "Icon Config"
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "position": {
+      "type": "enumeration",
+      "enum": ["left", "right"]
+    },
+    "width": {
+      "type": "string",
+      "default": "24"
+    },
+    "height": {
+      "type": "string", 
+      "default": "24"
+    }
+  }
+}

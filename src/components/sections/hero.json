@@ -1,0 +1,64 @@
+{
+  "collectionName": "components_sections_hero",
+  "info": {
+    "displayName": "Hero Section"
+  },
+  "attributes": {
+    "sectionID": {
+      "type": "string",
+      "required": true,
+      "default": "section-hero"
+    },
+    "sectionPage": {
+      "type": "string"
+    },
+    "customClass": {
+      "type": "string"
+    },
+    "underTextMobile": {
+      "type": "boolean"
+    },
+    "digitalDot": {
+      "type": "boolean",
+      "default": true
+    },
+    "tagHeading": {
+      "type": "enumeration",
+      "enum": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h5",
+        "h6"
+      ],
+      "default": "h1"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "cards": {
+      "type": "component",
+      "component": "hero.badge",
+      "repeatable": true,
+      "max": 4
+    },
+    "buttons": {
+      "type": "component",
+      "component": "ui.button",
+      "repeatable": true,
+      "max": 2
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_pricing_feature",
+  "info": {
+    "displayName": "Feature"
+  },
+  "attributes": {
+    "identifier": {
+      "type": "integer",
+      "required": true,
+      "unique": true
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "iconHide": {
+      "type": "boolean",
+      "default": false
+    },
+    "tooltipTitle": {
+      "type": "text"
+    },
+    "tooltipList": {
+      "type": "json"
+    },
+    "included": {
+      "type": "json",
+      "required": true
+    }
+  }
+}

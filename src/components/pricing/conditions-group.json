@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_pricing_conditions_group",
+  "info": {
+    "displayName": "Conditions Group"
+  },
+  "attributes": {
+    "services": {
+      "type": "component",
+      "component": "pricing.conditions"
+    }, 
+    "comercial": {
+      "type": "component",
+      "component": "pricing.conditions"
+    }
+  }
+}

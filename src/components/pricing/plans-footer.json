@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_pricing_plans_footers",
+  "info": {
+    "displayName": "Plans Footer"
+  },
+  "attributes": {
+    "buttons": {
+      "type": "component",
+      "repeatable": true,
+      "component": "pricing.button"
+    }
+  }
+}

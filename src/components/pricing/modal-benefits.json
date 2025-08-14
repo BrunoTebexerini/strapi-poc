@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_pricing_modal_benefits",
+  "info": {
+    "displayName": "Modal Benefits"
+  },
+  "attributes": {
+    "benefits": {
+      "type": "component",
+      "repeatable": true,
+      "component": "pricing.benefits"
+    }
+  }
+}
