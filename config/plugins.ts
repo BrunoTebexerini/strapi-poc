@@ -1,16 +1,21 @@
-const path = require('path');
-const os = require('os');
-
-// Definir diretório temporário personalizado
-const customTmpDir = path.join(__dirname, '..', 'temp');
-
-// Sobrescrever o diretório temporário do sistema
-os.tmpdir = () => customTmpDir;
-
-module.exports = () => ({
+module.exports = ({ env }) => ({
   upload: {
     config: {
-      sizeLimit: 250 * 1024 * 1024, // 250mb
+      provider: 'cloudinary',
+      providerOptions: {
+        cloud_name: env('CLOUDINARY_NAME'),
+        api_key: env('CLOUDINARY_KEY'),
+        api_secret: env('CLOUDINARY_SECRET'),
+      },
+      actionOptions: {
+        upload: {
+          folder: 'strapi-uploads',
+          resource_type: 'auto',
+        },
+        uploadStream: {},
+        delete: {},
+      },
+      sizeLimit: 250 * 1024 * 1024,
     },
   },
 });
