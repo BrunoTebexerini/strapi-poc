@@ -11,6 +11,9 @@ module.exports = ({ env }) => ({
         upload: {
           folder: 'strapi-uploads',
           resource_type: 'auto',
+          eager: [
+            { width: 300, height: 300, crop: 'limit' }
+          ]
         },
         uploadStream: {},
         delete: {},
