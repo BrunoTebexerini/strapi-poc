@@ -410,6 +410,40 @@ export interface AdminUser extends Struct.CollectionTypeSchema {
   };
 }
 
+export interface ApiAbrirEmpresaTempAbrirEmpresaTemp
+  extends Struct.CollectionTypeSchema {
+  collectionName: 'abrir_empresa_temps';
+  info: {
+    displayName: 'abrir-empresa-temp';
+    pluralName: 'abrir-empresa-temps';
+    singularName: 'abrir-empresa-temp';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    content: Schema.Attribute.DynamicZone<
+      ['sections.pricing-table', 'sections.hero', 'sections.blog']
+    >;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    estado: Schema.Attribute.String;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::abrir-empresa-temp.abrir-empresa-temp'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    slug: Schema.Attribute.UID;
+    title: Schema.Attribute.String;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
 export interface ApiAbrirEmpresaAbrirEmpresa extends Struct.SingleTypeSchema {
   collectionName: 'abrir_empresas';
   info: {
@@ -950,6 +984,7 @@ declare module '@strapi/strapi' {
       'admin::transfer-token': AdminTransferToken;
       'admin::transfer-token-permission': AdminTransferTokenPermission;
       'admin::user': AdminUser;
+      'api::abrir-empresa-temp.abrir-empresa-temp': ApiAbrirEmpresaTempAbrirEmpresaTemp;
       'api::abrir-empresa.abrir-empresa': ApiAbrirEmpresaAbrirEmpresa;
       'plugin::content-releases.release': PluginContentReleasesRelease;
       'plugin::content-releases.release-action': PluginContentReleasesReleaseAction;

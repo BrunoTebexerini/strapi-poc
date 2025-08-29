@@ -1,0 +1,32 @@
+{
+  "kind": "collectionType",
+  "collectionName": "abrir_empresa_temps",
+  "info": {
+    "singularName": "abrir-empresa-temp",
+    "pluralName": "abrir-empresa-temps",
+    "displayName": "abrir-empresa-temp"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "slug": {
+      "type": "uid"
+    },
+    "title": {
+      "type": "string"
+    },
+    "estado": {
+      "type": "string"
+    },
+    "content": {
+      "type": "dynamiczone",
+      "components": [
+        "sections.pricing-table",
+        "sections.hero",
+        "sections.blog"
+      ]
+    }
+  }
+}
